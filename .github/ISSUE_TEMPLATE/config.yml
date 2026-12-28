@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: How to report a card, in the user guide
+    url: https://xavierdpt.github.io/flashcard-industry/guide-marks.html#telling-us
+    about: How to say that you disagree with a card, and how to export several disagreements at once.

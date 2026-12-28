@@ -1,0 +1,23 @@
+name: Several cards at once
+description: Send the disagreements that you recorded on the site, exported from My cards.
+title: "Several cards: "
+labels: [content]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        In [My cards](https://xavierdpt.github.io/flashcard-industry/my-cards.html), choose **Export to JSON** with **"Disagreements only"** checked, open the file, and paste its content below.
+
+        **This report is public**: the file holds the notes that you wrote on these cards. Read them again before sending, and remove anything personal.
+  - type: textarea
+    id: export
+    attributes:
+      label: Content of the exported file
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: comment
+    attributes:
+      label: Anything to add?
+      description: For instance what these cards have in common, or sources that support your view.

@@ -1,0 +1,43 @@
+name: A card is wrong
+description: The content of a card is false, out of date, unclear, or does not match its sources.
+title: "Card: "
+labels: [content]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping to correct the cards. **This report is public**: please don't write anything personal, such as details about your health.
+  - type: input
+    id: card
+    attributes:
+      label: Address of the card
+      description: Open the card and copy the address of the page. It ends with the number of the card.
+      placeholder: https://xavierdpt.github.io/flashcard-industry/17-basic-knitting-techniques.html#card-100
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is the problem?
+      options:
+        - It is false
+        - It is out of date
+        - It is too general, or an important exception is missing
+        - It does not match the source it cites
+        - It is unclear or badly written
+        - The image or the 3D scene is wrong
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: What is wrong, and why?
+      description: Quote the words that are wrong, and say what they should be if you know.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: A source that supports your view
+      description: Optional, but it helps a lot. A link to a study, a guideline or a reference book, with the passage if you can.

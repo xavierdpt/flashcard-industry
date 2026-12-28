@@ -1,0 +1,22 @@
+name: A question about a card or its sources
+description: Ask what a card means, where a statement comes from, or the name of an undisclosed source.
+title: "Question: "
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This question is public**, and the site can't give medical advice: please don't describe your own health.
+  - type: input
+    id: card
+    attributes:
+      label: Address of the card or page
+      description: Copy the address of the page.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
